@@ -16,19 +16,17 @@ export default function HeroSection() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="lg:col-span-7 flex flex-col items-start justify-center"
         >
-          {/* Judul Utama */}
+          {/* Judul */}
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
             <span className="text-[#37763F]">STOP</span>{" "}
             <span className="text-[#F3B000]">Pakai Excel!</span> <br />
             <span className="text-[#F3B000]">Saatnya UMKM Go Digital</span>
           </h1>
 
-          {/* Subtitle */}
           <p className="text-xl sm:text-2xl font-semibold text-[#2D5A4C] mb-8">
             HRIS For UMKM
           </p>
 
-          {/* CTA Buttons */}
           <div className="flex flex-wrap items-center gap-4">
             <motion.a
               href="#demo"
@@ -50,7 +48,7 @@ export default function HeroSection() {
           </div>
         </motion.div>
 
-        {/* KOLOM KANAN: 1 Gambar Mockup Utuh */}
+        {/* KOLOM KANAN: Gambar Mockup */}
         <motion.div 
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
