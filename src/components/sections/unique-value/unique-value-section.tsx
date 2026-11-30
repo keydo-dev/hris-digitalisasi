@@ -7,9 +7,10 @@ interface ValueItem {
   id: number;
   title: string;
   description: string;
-  bgActive: string;
-  bgInactive: string;
+  bgColor: string;
   textColor: string;
+  descColor: string;
+  badgeClass: string;
 }
 
 const valueItems: ValueItem[] = [
@@ -18,36 +19,40 @@ const valueItems: ValueItem[] = [
     title: "All-in-One Solution",
     description:
       "Solusi lintas divisi (HR, Marketing, & Pajak) yang terintegrasi penuh tanpa perlu mengelola banyak vendor berbeda.",
-    bgActive: "bg-[#1E3A2B]", // Hijau gelap pekat
-    bgInactive: "bg-[#385451]", // Kuning/Aksen
+    bgColor: "bg-[#1E3A2B]",
     textColor: "text-white",
+    descColor: "text-emerald-100/90",
+    badgeClass: "bg-white/15 text-white",
   },
   {
     id: 2,
     title: "Transparan & Terjangkau",
     description:
       "Memberikan kejelasan struktur biaya tanpa ada biaya tersembunyi, dirancang ramah untuk anggaran bisnis skala kecil hingga menengah.",
-    bgActive: "bg-[#1E3A2B]",
-    bgInactive: "bg-[#E3AB23]", // Abu-abu kebiruan / sage
-    textColor: "text-white",
+    bgColor: "bg-[#E3AB23]",
+    textColor: "text-[#1E3A2B]",
+    descColor: "text-[#1E3A2B]/90",
+    badgeClass: "bg-black/10 text-[#1E3A2B]",
   },
   {
     id: 3,
     title: "Bahasa Praktis & Solutif",
     description:
       "Penyampaian informasi dan fitur sistem menggunakan bahasa yang mudah dipahami sehari-hari tanpa istilah teknis yang rumit.",
-    bgActive: "bg-[#1E3A2B]",
-    bgInactive: "bg-[#98AEAB]",
-    textColor: "text-white",
+    bgColor: "bg-[#98AEAB]",
+    textColor: "text-[#1E3A2B]",
+    descColor: "text-[#1E3A2B]/90",
+    badgeClass: "bg-black/10 text-[#1E3A2B]",
   },
   {
     id: 4,
     title: "Hasil Terstruktur & Profesional",
     description:
       "Membantu perusahaan menghasilkan laporan, manajemen data, dan pengelolaan operasional yang rapi serta tervalidasi secara profesional.",
-    bgActive: "bg-[#1E3A2B]",
-    bgInactive: "bg-[#7E7047]",
+    bgColor: "bg-[#7E7047]",
     textColor: "text-white",
+    descColor: "text-white/90",
+    badgeClass: "bg-white/15 text-white",
   },
 ];
 
@@ -87,38 +92,46 @@ export default function UniqueValueSection() {
                 onClick={() => setActiveId(item.id)}
                 initial={false}
                 animate={{
-                  flex: isOpen ? 3.5 : 1, // Card yang aktif akan melebar, yang lain mengecil
+                  flex: isOpen ? 3.5 : 0.85,
                 }}
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className={`relative rounded-3xl p-8 cursor-pointer overflow-hidden shadow-xl flex flex-col justify-between transition-colors duration-500 min-h-[220px] lg:min-h-full ${
-                  isOpen ? "bg-[#1E3A2B] text-white" : `${item.bgInactive} text-neutral-900`
-                }`}
+                className={`relative rounded-3xl p-6 lg:p-7 cursor-pointer overflow-hidden shadow-xl flex flex-col justify-between min-h-[160px] lg:min-h-full ${item.bgColor} ${item.textColor}`}
               >
-                {/* Motif Garis Contour Tipis (Opsional untuk estetika background card tertutup) */}
-                {!isOpen && (
-                  <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
-                )}
+                {/* Motif titik halus */}
+                <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
 
-                {/* Bagian Atas / Nomor atau Header kecil */}
+                {/* Nomor / Badge Atas */}
                 <div className="flex justify-between items-center z-10">
-                  <span className={`text-xs font-bold px-3 py-1 rounded-full ${isOpen ? "bg-emerald-800/60 text-emerald-200" : "bg-black/10 text-neutral-800"}`}>
+                  <span className={`text-xs font-bold px-3 py-1 rounded-full ${item.badgeClass}`}>
                     0{item.id}
                   </span>
                 </div>
 
                 {/* Bagian Konten Teks */}
-                <div className="z-10 mt-auto">
-                  <h3 className={`text-xl sm:text-2xl font-bold tracking-tight mb-3 ${isOpen ? "text-white" : "text-neutral-900"}`}>
+                <div
+                  className={`z-10 mt-auto flex ${
+                    isOpen
+                      ? "flex-col items-start"
+                      : "flex-row lg:flex-col items-center lg:items-center justify-between lg:justify-end h-full pt-4"
+                  }`}
+                >
+                  <h3
+                    className={`text-xl sm:text-2xl font-bold tracking-tight ${
+                      isOpen
+                        ? "mb-3 text-left"
+                        : "lg:[writing-mode:vertical-rl] lg:rotate-180 lg:whitespace-nowrap lg:my-auto"
+                    }`}
+                  >
                     {item.title}
                   </h3>
 
-                  {/* Deskripsi hanya muncul dengan animasi halus saat card terbuka (isOpen) */}
+                  {/* Deskripsi hanya muncul saat card terbuka */}
                   {isOpen && (
                     <motion.p
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
-                      transition={{ duration: 0.4, delay: 0.1 }}
-                      className="text-xs sm:text-sm text-emerald-100/90 leading-relaxed font-normal"
+                      transition={{ duration: 0.35, delay: 0.1 }}
+                      className={`text-xs sm:text-sm leading-relaxed font-normal ${item.descColor}`}
                     >
                       {item.description}
                     </motion.p>
