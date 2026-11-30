@@ -53,7 +53,7 @@ export default function VisionMissionSection() {
           </motion.div>
 
           {/* Vision & Mission */}
-          <div className="lg:col-span-5 flex flex-col gap-6 justify-between">
+          <div className="lg:col-span-5 flex flex-col gap-6">
             
             {/* VISION */}
             <motion.div
@@ -67,7 +67,7 @@ export default function VisionMissionSection() {
                 scale: hoveredCard === "vision" ? 1.02 : 1,
               }}
               transition={{ duration: 0.3, ease: "easeInOut" }}
-              className="rounded-3xl bg-[#1E3A2B] text-white p-7 shadow-xl cursor-pointer transition-shadow duration-300"
+              className="rounded-3xl bg-[#1E3A2B] text-white p-7 shadow-xl cursor-pointer transition-shadow duration-300 flex-1 flex flex-col justify-start min-h-[210px]"
             >
               <h4 className="text-lg font-bold text-white mb-2">Our Vision</h4>
               <p className="text-xs sm:text-sm text-emerald-100/90 leading-relaxed">
@@ -87,7 +87,7 @@ export default function VisionMissionSection() {
                 scale: hoveredCard === "mission" ? 1.02 : 1,
               }}
               transition={{ duration: 0.3, ease: "easeInOut" }}
-              className="rounded-3xl bg-white/90 backdrop-blur-md text-[#1E3A2B] p-7 shadow-xl cursor-pointer transition-shadow duration-300"
+              className="rounded-3xl bg-white/90 backdrop-blur-md text-[#1E3A2B] p-7 shadow-xl cursor-pointer transition-shadow duration-300 shrink-0"
             >
               <h4 className="text-lg font-bold text-neutral-900 mb-3">Our Mission</h4>
               <ul className="space-y-2 text-xs sm:text-sm text-neutral-700 leading-relaxed list-disc list-inside">
