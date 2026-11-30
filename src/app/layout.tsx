@@ -5,8 +5,13 @@ import "./globals.css";
 // import Footer from "@/components/layout/footer";
 
 export const metadata: Metadata = {
-  title: "Company Profile | HRIS By Digitalisasi",
+  title: "HRIS By Digitalisasi",
   description: "Website resmi profil perusahaan kami.",
+  icons: {
+    icon: "/images/logo-digitalisasi.png", // atau "/favicon.ico"
+    shortcut: "/images/logo-digitalisasi.png",
+    apple: "/images/logo-digitalisasi.png",
+  },
 };
 
 export default function RootLayout({

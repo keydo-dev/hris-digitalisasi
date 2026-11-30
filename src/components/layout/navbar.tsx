@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import { motion, animate } from "framer-motion";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 const navLinks = [
   { name: "Home", href: "#home" },
@@ -77,13 +78,16 @@ export default function Navbar() {
             });
           }}
         >
-          <div className="relative flex items-center justify-center w-8 h-8 rounded-lg bg-neutral-800 border border-white/10 text-white font-serif font-bold text-base">
-            hr
-            <span className="absolute -bottom-0.5 -right-0.5 w-2 h-2 bg-emerald-400 rounded-full border border-neutral-900" />
+          <div className="relative flex items-center justify-center">
+            <Image 
+                          src="/images/logo-full-digitalisasi.png"
+                          alt="HRIS By Digitalisasi Logo" 
+                          width={219.98} 
+                          height={49} 
+                          className="w-full h-auto object-contain rounded-3xl"
+                          priority
+                        />
           </div>
-          <span className="text-[#355552] font-semibold text-sm tracking-wide whitespace-nowrap">
-            HRIS By Digitalisasi
-          </span>
         </motion.div>
 
         {/* Navigation Links dengan Animasi Sliding Pill */}

@@ -98,7 +98,7 @@ export default function CtaSection() {
         >
           {/* Gambar Tablet / Mockup */}
           <Image
-            src="/images/oprasional-card.webp" 
+            src="/images/banner-bottom.png" 
             alt="Transformasi Digital UMKM"
             fill
             className="object-cover object-center"

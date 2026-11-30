@@ -63,7 +63,7 @@ export default function HeroSection() {
           >
             {/* Image Mockup*/}
             <Image 
-              src="/images/iphone-mockup.webp"
+              src="/images/iphone-mockup.png"
               alt="HRIS By Digitalisasi Mobile App" 
               width={700} 
               height={700} 

@@ -15,19 +15,19 @@ const cardsData: CardItem[] = [
     title: "Kebutuhan Teknologi",
     description:
       "Mengintegrasikan teknologi modern untuk meningkatkan efisiensi, mempercepat alur kerja, dan mendorong inovasi berkelanjutan.",
-    imageSrc: "/images/teknologi-card.webp",
+    imageSrc: "/images/teknologi-card.png",
   },
   {
     title: "Tata Kelola Operasional",
     description:
       "Membangun standar prosedur dan pengawasan sistematis guna memastikan seluruh aktivitas operasional berjalan secara tertib, efisien, dan transparan.",
-    imageSrc: "/images/oprasional-card.webp",
+    imageSrc: "/images/oprasional-card.png",
   },
   {
     title: "Strategi Pemasaran",
     description:
       "Merancang pendekatan pemasaran berbasis data untuk menjangkau target pasar secara tepat, memperkuat identitas brand, dan mendorong pertumbuhan bisnis.",
-    imageSrc: "/images/pemasaran-card.webp",
+    imageSrc: "/images/pemasaran-card.png",
   },
 ];
 

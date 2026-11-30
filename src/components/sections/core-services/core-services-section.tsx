@@ -18,7 +18,7 @@ const servicesData: ServiceItem[] = [
     id: 1,
     title: "HR dan Operasional",
     icon: <Settings className="w-5 h-5" />,
-    image: "/images/oprasional-card.webp",
+    image: "/images/core-service-img-1.png",
     points: [
       "Digitalisasi Sistem HR (Absensi, Cuti, Payroll)",
       "Penyusunan Fondasi HR (Visi Misi, SOP, Jobdesc, KPI, Training, Team Building)",
@@ -29,7 +29,7 @@ const servicesData: ServiceItem[] = [
     id: 2,
     title: "Marketing dan Branding",
     icon: <Megaphone className="w-5 h-5" />,
-    image: "/images/pemasaran-card.webp",
+    image: "/images/core-service-img-2.png",
     points: [
       "Desain Logo & Brand Identity",
       "Marketing Tools (Flyer, Brochure, Banner, dll.)",
@@ -40,7 +40,7 @@ const servicesData: ServiceItem[] = [
     id: 3,
     title: "Finansial dan Pajak",
     icon: <Wallet className="w-5 h-5" />,
-    image: "/images/teknologi-card.webp",
+    image: "/images/core-service-img-3.png",
     points: [
       "Perhitungan & Pelaporan Pajak Perorangan",
       "Perhitungan & Pelaporan Pajak Badan Usaha",

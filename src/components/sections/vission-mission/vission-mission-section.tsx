@@ -37,7 +37,7 @@ export default function VisionMissionSection() {
             {/* Gambar */}
             <div className="relative w-full h-[320px] rounded-2xl overflow-hidden mb-6 bg-neutral-200">
               <Image
-                src="/images/oprasional-card.webp"
+                src="/images/our-vision.png"
                 alt="Our Story"
                 fill
                 className="object-cover object-center"

@@ -19,7 +19,7 @@ const valueItems: ValueItem[] = [
     description:
       "Solusi lintas divisi (HR, Marketing, & Pajak) yang terintegrasi penuh tanpa perlu mengelola banyak vendor berbeda.",
     bgActive: "bg-[#1E3A2B]", // Hijau gelap pekat
-    bgInactive: "bg-[#D4AF37]", // Kuning/Aksen
+    bgInactive: "bg-[#385451]", // Kuning/Aksen
     textColor: "text-white",
   },
   {
@@ -28,7 +28,7 @@ const valueItems: ValueItem[] = [
     description:
       "Memberikan kejelasan struktur biaya tanpa ada biaya tersembunyi, dirancang ramah untuk anggaran bisnis skala kecil hingga menengah.",
     bgActive: "bg-[#1E3A2B]",
-    bgInactive: "bg-[#94A3B8]", // Abu-abu kebiruan / sage
+    bgInactive: "bg-[#E3AB23]", // Abu-abu kebiruan / sage
     textColor: "text-white",
   },
   {
@@ -37,7 +37,7 @@ const valueItems: ValueItem[] = [
     description:
       "Penyampaian informasi dan fitur sistem menggunakan bahasa yang mudah dipahami sehari-hari tanpa istilah teknis yang rumit.",
     bgActive: "bg-[#1E3A2B]",
-    bgInactive: "bg-[#64748B]",
+    bgInactive: "bg-[#98AEAB]",
     textColor: "text-white",
   },
   {
@@ -46,7 +46,7 @@ const valueItems: ValueItem[] = [
     description:
       "Membantu perusahaan menghasilkan laporan, manajemen data, dan pengelolaan operasional yang rapi serta tervalidasi secara profesional.",
     bgActive: "bg-[#1E3A2B]",
-    bgInactive: "bg-[#475569]",
+    bgInactive: "bg-[#7E7047]",
     textColor: "text-white",
   },
 ];
@@ -69,7 +69,7 @@ export default function UniqueValueSection() {
           </div>
           
           <div className="lg:col-span-5 flex flex-col items-start lg:items-end">
-            <div className="bg-[#FFD43B] px-32 py-1.5 rounded-full mb-3 shadow-sm inline-block" />
+            <div className="bg-[#FFD43B] px-60 py-4.5 rounded-full mb-3 shadow-sm inline-block" />
             <p className="text-xs sm:text-sm text-[#1E3A2B] font-medium leading-relaxed max-w-md text-left lg:text-right">
               HRIS by Digitalisasi mengunggulkan efisiensi pengelolaan SDM melalui otomatisasi administrasi, data real-time, dan akses mandiri karyawan demi tata kelola perusahaan yang transparan dan modern.
             </p>
