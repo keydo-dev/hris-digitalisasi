@@ -73,6 +73,7 @@ export default function CoreServicesSection() {
             return (
               <motion.div
                 key={item.id}
+                onMouseEnter={() => setActiveId(item.id)}
                 onClick={() => setActiveId(item.id)}
                 layout
                 transition={{ duration: 0.5, type: "spring", stiffness: 300, damping: 30 }}
